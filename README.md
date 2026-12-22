@@ -4,6 +4,8 @@
 
 React + TypeScript 前端 · FastAPI 后端 · 事件溯源（SQLite / PostgreSQL）· Claude / DeepSeek / 本机 Claude Code / 本机 Codex 四种模型驱动 · 181 个评测用例
 
+**在线试玩：<https://avalon.jiashao.tech/>**（不用注册；线上目前只有内置机器人，大模型座位要在本地运行时接入）
+
 ## 解决什么问题
 
 | 问题 | 这里的做法 |
@@ -37,7 +39,7 @@ React + TypeScript 前端 · FastAPI 后端 · 事件溯源（SQLite / PostgreSQ
 | 本机 Codex，32 个主持用例 | 事实句、规则提示、角色名三项检查 100% 通过 |
 | 机器人互打，好人胜率 | 5–12 人 10%–41%（邪恶方偏强，见评测文档） |
 
-还没有的：在线 Demo（部署暂缓）、真人试玩反馈、Claude / DeepSeek 的实测数字（需要付费密钥）、多人联机。
+还没有的：线上的大模型座位、真人试玩反馈、Claude / DeepSeek 的实测数字（需要付费密钥）、多人联机。
 
 ## 架构
 
@@ -57,7 +59,7 @@ flowchart LR
 
 ## 从这里开始
 
-1. 按下面的“本地运行”把后端和前端跑起来，打开 <http://localhost:5173>，选“观战”看一局 AI 互打，结束后点“从头回放”。
+1. 打开 <https://avalon.jiashao.tech/>，或按下面的“本地运行”在自己电脑上跑起来（<http://localhost:5173>），选“观战”看一局机器人或 AI 互打，结束后点“从头回放”。
 2. 读 [`docs/adr/`](docs/adr/README.md) 里的三篇设计决策。
 3. 版本历史见 [`CHANGELOG.md`](CHANGELOG.md)，后续计划见 [`docs/roadmap.md`](docs/roadmap.md)。
 
